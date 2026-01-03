@@ -1,0 +1,56 @@
+{
+  "name": "@promstack-1/sdk",
+  "version": "1.0.1",
+  "description": "Official SDK for PromStack - AI Prompt Management Platform",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --dts",
+    "dev": "tsup src/index.ts --format cjs,esm --dts --watch",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "eslint src --ext .ts",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "prompt",
+    "llm",
+    "openai",
+    "gpt",
+    "ai",
+    "prompt-engineering",
+    "prompt-management"
+  ],
+  "author": "PromStack Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/PromStack-1/sdk"
+  },
+  "bugs": {
+    "url": "https://github.com/PromStack-1/sdk/issues"
+  },
+  "homepage": "https://promstack.com",
+  "dependencies": {},
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "tsup": "^8.0.0",
+    "typescript": "^5.3.0",
+    "vitest": "^1.2.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
